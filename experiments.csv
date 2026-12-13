@@ -1,0 +1,8 @@
+name,trainable_params,train_minutes,peak_memory_gb,dev_accuracy
+base_zeroshot,0,0,,0.5033
+base_fewshot_3,0,0,,0.5733
+lora_r16_all_linear_full,10822656,55.4,5.9,0.8233
+lora_r16_all,10822656,18.3,5.9,0.7933
+lora_r8_all,5411328,18.3,5.8,0.7833
+lora_r16_attn,4915200,16.4,5.6,0.7667
+qlora_r16_all,10822656,18.0,5.2,0.78
